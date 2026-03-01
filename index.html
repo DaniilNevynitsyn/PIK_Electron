@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма опитування</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Форма опитування</h1>
+        <form id="surveyForm">
+            <div class="form-group">
+                <label for="music">Ваш улюблений жанр музики</label>
+                <div class="input-wrapper">
+                    <input type="text" id="music" placeholder="Введіть відповідь..." autocomplete="off">
+                    <button type="button" class="clear-field-btn" data-target="music" title="Очистити поле">×</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="month">Місяць вашого народження</label>
+                <div class="input-wrapper">
+                    <input type="text" id="month" placeholder="Введіть відповідь..." autocomplete="off">
+                    <button type="button" class="clear-field-btn" data-target="month" title="Очистити поле">×</button>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="phrase">Ваша улюблена фраза</label>
+                <div class="input-wrapper">
+                    <input type="text" id="phrase" placeholder="Введіть відповідь..." autocomplete="off">
+                    <button type="button" class="clear-field-btn" data-target="phrase" title="Очистити поле">×</button>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button type="submit" id="saveBtn">Зберегти відповідь</button>
+                <button type="button" id="clearAllBtn">Очистити</button>
+            </div>
+        </form>
+        <div id="statusMessage" class="status-message"></div>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+
+</html>
